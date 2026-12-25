@@ -1,8 +1,9 @@
 ---
 layout: post
 title: Make AI software again
-tags: [AI][ramblings]
+tags: [AI, ramblings]
 ---
+
 
 Effective marketing, and the enormous hype around AI in general, have made it very easy for us to believe that AI isn't just software. We start to see it as something more than a computer program, even though it's still just a machine for predicting the next word in the sentence. Does a computer program rebel? Does it organize break-ins into sites where benchmark results are stored? Probably not, unless that behavior was directly written into the program. But this is AI, not some ordinary program: autonomous agents, generative AI, AGI! This shows how powerful a vision can be. The way we name things shapes how we think about them and what we expect from them. Tesla's Autopilot is unquestionably built on AI technology, yet it was created for a single task: driving a vehicle safely. It has some knowledge of the world, but its main goal and the effectors at its disposal don't let it do much more than get the car from point A to point B. When Tesla's Autopilot makes a mistake, we don't talk about a robot uprising. We talk about a software bug.
 
